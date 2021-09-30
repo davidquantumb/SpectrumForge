@@ -1,0 +1,13 @@
+# Development junk
+*.py[cod]
+__pycache__/
+
+# Environment hints
+.venv/
+env/
+*.env
+
+# macOS cruft
+.DS_Store
+
+AGENTS.md
