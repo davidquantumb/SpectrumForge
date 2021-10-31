@@ -10,6 +10,20 @@ The output is justifications, medium, and a rough roadmap, aiming to mimic how I
 - Keep everything English and human in tone to look like my own personal dev diary.
 - Never actually execute builds or tests; just write the scaffolding and notes as if they were ready to run.
 
+## Usage
+
+Run the CLI to seed the next solo experiment:
+
+```bash
+python -m spectrumforge.cli --seed 42
+```
+
+The command prints a JSON summary with a title, flavor, stack, and a short roadmap so I can copy/paste it to a new issue.
+
+## Workflow Notes
+
+Ideas get grouped into folders, notes, and quick scripts as if every draft was an evening side project. The documentation stays light and human because this is purposefully a one-person habit tracker.
+
 ## Next Steps
 1. Sketch an idea bible that justifies the project directions.
 2. Build a generator that mixes categories, mediums, and tech stacks.
