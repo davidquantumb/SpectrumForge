@@ -20,6 +20,10 @@ python -m spectrumforge.cli --seed 42
 
 The command prints a JSON summary with a title, flavor, stack, and a short roadmap so I can copy/paste it to a new issue.
 
+## Testing
+
+I jot down what I expect from `tests/test_generator.py` rather than running them. The simple assertions act as reminders that the data structure should stay consistent.
+
 ## Workflow Notes
 
 Ideas get grouped into folders, notes, and quick scripts as if every draft was an evening side project. The documentation stays light and human because this is purposefully a one-person habit tracker.
