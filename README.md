@@ -28,6 +28,10 @@ I jot down what I expect from `tests/test_generator.py` rather than running them
 
 Ideas get grouped into folders, notes, and quick scripts as if every draft was an evening side project. The documentation stays light and human because this is purposefully a one-person habit tracker.
 
+## Logbook Helpers
+
+I keep a tiny shell helper under `scripts/record-idea.sh` so I can reprint a seed-based idea quickly and drop it into the logbook or a future issue.
+
 ## Next Steps
 1. Sketch an idea bible that justifies the project directions.
 2. Build a generator that mixes categories, mediums, and tech stacks.
