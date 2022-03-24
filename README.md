@@ -33,6 +33,7 @@ Ideas get grouped into folders, notes, and quick scripts as if every draft was a
 I keep a tiny shell helper under `scripts/record-idea.sh` so I can reprint a seed-based idea quickly and drop it into the logbook or a future issue.
 
 ## Next Steps
+Detailed phases live in `docs/roadmap.md` so I can revisit what to work on next without flipping through commits.
 1. Sketch an idea bible that justifies the project directions.
 2. Build a generator that mixes categories, mediums, and tech stacks.
 3. Commit often with varied timestamps so it shows a genuine progression.
