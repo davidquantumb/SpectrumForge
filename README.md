@@ -32,6 +32,8 @@ Ideas get grouped into folders, notes, and quick scripts as if every draft was a
 
 I keep a tiny shell helper under `scripts/record-idea.sh` so I can reprint a seed-based idea quickly and drop it into the logbook or a future issue.
 
+I can also use `format_summary` to turn the idea into markdown before copying it into a journal page—just import `{ generate_project, format_summary }` and print the result.
+
 ## Next Steps
 Detailed phases live in `docs/roadmap.md` so I can revisit what to work on next without flipping through commits.
 1. Sketch an idea bible that justifies the project directions.
