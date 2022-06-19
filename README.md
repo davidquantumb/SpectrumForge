@@ -26,7 +26,7 @@ I jot down what I expect from `tests/test_generator.py` rather than running them
 
 ## Workflow Notes
 
-Ideas get grouped into folders, notes, and quick scripts as if every draft was an evening side project. The documentation stays light and human because this is purposefully a one-person habit tracker.
+Ideas get grouped into folders, notes, and quick scripts as if every draft was an evening side project. The documentation stays light and human because this is purposefully a one-person habit tracker. I also keep a short `notes/experiment-journal.md` log so I can remember how I phrased the idea on a given night.
 
 ## Logbook Helpers
 
