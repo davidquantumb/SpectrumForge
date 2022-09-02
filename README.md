@@ -36,6 +36,7 @@ I can also use `format_summary` to turn the idea into markdown before copying it
 
 ## Next Steps
 Detailed phases live in `docs/roadmap.md` so I can revisit what to work on next without flipping through commits.
+I also jot the nights when I finish a chunk inside `notes/reflections.md` so the project feels like a personal diary.
 1. Sketch an idea bible that justifies the project directions.
 2. Build a generator that mixes categories, mediums, and tech stacks.
 3. Commit often with varied timestamps so it shows a genuine progression.
